@@ -1,0 +1,521 @@
+ :root{
+    --text-color: aqua;
+    --abot-body-color: #1e2a2f;
+    --text-color-1: #fff;
+ }
+ /* Common Css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+      overflow-x: hidden;
+ }
+ ul,ol{
+    list-style: none;
+ }
+ a{
+    text-decoration: none;
+ }
+ span{
+    color: var(--text-color);
+ }
+/*  Comon Css End */
+
+/* Navber Css Start */
+.navlogo {
+   padding-top: 0px;
+    display: inline-block;
+}
+nav{
+ background: radial-gradient(circle at right, #0f0124, #1a0033, #0a0018);
+   color: var(--text-color-1);
+height: 60px;
+border-radius: 5px;
+position: fixed;
+ top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+
+  
+}
+.navmanu ul li {
+    display: inline-block;
+    margin-left: 30px; 
+}
+.navmanu ul li a{
+    color: var(--text-color-1);
+    font-size: 19px;
+    transition: border-position 0.50s ease, color 0.50s ease;
+}
+.navmanu ul li a:hover{
+    color: var(--text-color);-
+
+    border-bottom: 2px solid var(--text-color);
+}
+
+.navmanu ul{
+    margin-left: 290px;
+    margin-top: -36px;
+   
+}
+.navlogo a{
+    color: var(--text-color-1);
+    font-size: 30px;
+}
+.navlogo span{
+  
+    font-size: 40px;
+}
+.icons{
+    display: none;
+}
+.navmanu .cross {
+    display: none;
+}
+
+
+/* Navber Css End*/
+/* Banner css start */
+#Banner{
+     background: radial-gradient(circle at right, #080013, #05000a, #0a0018);
+     width: 100%;
+   
+  
+   
+
+   
+}
+.history{
+    padding-top: 120px;
+    padding-bottom: 150px;
+   
+}
+.history h2{
+    font-size: 40px;
+    color: var(--text-color-1);
+    line-height: 60px;
+
+    
+}
+.history p{
+    color: var(--text-color-1);
+    font-size: 18px;
+    line-height: 27px;
+    padding-bottom: 50px;
+
+}
+.history .call h5{
+    display: inline-block;
+    color: var(--text-color-1);
+    font-size: 20px;
+   
+}
+.history .call p{
+    display: inline-block;
+}
+.history .call.m{
+
+justify-content: space-between;
+}
+.history .call a i{
+    color: red;
+}
+.history button {
+    width: 125px;
+    height: 50px;
+    color: var(--text-color);
+    border: 2px solid var(--text-color);
+    border-radius: 15px;
+    position: absolute;
+    background-color: transparent;
+    
+  
+    background: linear-gradient(to right, var(--text-color) 50%, transparent 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    transition: background-position 0.50s ease, color 0.50s ease;
+}
+
+.history button:hover {
+    background-position: left bottom;
+    color: #0f0124;
+}
+.bennerimg .box{
+    /* width: 640px;
+    height: 500px; */
+   
+    background: radial-gradient(circle , #080013, #05000a, #080013);
+   
+
+}
+.bennerimg img {    
+    width: 274px;
+    height: 295px;
+     margin-top: 100px; 
+     margin-left: 230px; 
+    border: 3px solid var(--text-color);
+    border-radius: 10px;
+  filter: drop-shadow(0 0 10px rgb(9, 200, 159));
+
+  
+}
+.icon{
+    display: flex;
+    gap: 30px;
+    padding-bottom: 50px;
+
+}
+.icon a{
+
+     width: 40px;
+     height: 39px;
+     border: 2px solid var(--text-color);
+     text-align: center;
+     margin-top: 10px; 
+     padding-top: 6px;
+    color: var(--text-color);
+}
+/* Baneer css end */
+
+/* about css start */
+#about{
+    background: var(--abot-body-color);
+    width: 100%;
+    height: auto;
+ 
+}
+#about .container h2{
+    color: var(--text-color);
+    font-size: 50px;
+    font-weight: 100;
+ text-align: center;
+ padding-top: 50px;
+
+}
+
+.detail .manu{
+    color: var(--text-color-1);
+    padding-bottom: 60px;
+     transform: translateX(-200px);
+     opacity: 0;
+     transition: 1s;
+  
+  
+}
+.detail .manu.show{
+    opacity: 1;
+    transform: translateX(0);
+}
+    
+
+
+.detail .manu h4{
+font-weight: bold;
+font-size: 33px;
+}
+.detail .manu p{
+    font-size: 20px;
+    line-height: 30px;
+    padding-left: 30px;
+   border-left: 4px dashed aqua;
+}
+.manu.li{
+    transform: translateX(200px);
+}
+.manu.c{
+    transform: translateX(200px);
+}
+.manu.li ul li {
+    display: inline-block;
+    margin-left: 10px; 
+    border: 1px solid aqua;
+    border-radius: 5px;
+    width: auto;
+    padding: 2px 5px;
+}
+.manu.li ul li a{
+    color: var(--text-color-1);
+}
+.manu.c a{
+    color: var(--text-color-1);
+    border: 1px solid aqua;
+   padding: 12px;
+   border-radius: 5px;
+   font-weight: bold;
+}
+
+
+/* about css end */
+/* Skill part start */
+#Skill{
+background: #020617;
+border: 1px solid #1e293b;
+}
+.text{
+        text-align: center;
+
+}
+.text h4{
+    color:  var(--text-color);
+    font-size: 50px;
+    padding-top: 20px;
+    display: inline-block;  
+    border-bottom: 5px solid #4cc9f0;
+    border-radius: 10px;
+    padding-bottom: 15px;
+}
+.sri{
+    margin: 50px 0px;
+    background: var(--abot-body-color);
+box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;}
+
+
+.sri h5{
+    color: var(--text-color);
+    font-size: 30px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+    text-align: center;
+    
+}
+.sri ul li{
+    color: var(--text-color-1);
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+.progress-bar{
+    justify-content: normal;
+    
+}
+.progress-bar .progress{
+    height: 35px;
+
+    
+}
+.progress-bar h3{
+    color: var(--text-color);
+    padding-top: 20px;
+}
+/* skill part end */
+/* Prozect section start */
+#prozect{
+    background-color: #292E33;
+    padding: 20px;
+}
+#prozect .pz{
+    width: 500px;
+   
+    background-color: #250821;
+    margin: 50px  0;
+   
+
+}
+.pz img{
+  width: 90%;
+  margin: 30px 22px;
+  justify-content: center;
+}
+.pz h5{
+    color: var(--text-color);
+    font-size: 30px;
+}
+.pz p{
+color: var(--text-color-1);
+
+
+}
+.pz a{
+    text-decoration: underline;
+   
+}
+.pz .live{
+    
+      display: flex;
+  justify-content: space-between;
+    margin-top: 15px; 
+    margin-bottom: 10px; 
+}
+.pz .live a{
+        text-decoration: none;
+        color: var(--text-color);
+        font-size: 20px;
+}
+
+#prozect .pg {
+  max-width: 500px;
+  background-color: #250821;
+  margin: 50px auto;
+
+
+}
+.pg img{
+  width: 90%;
+  margin: 30px 22px;
+  justify-content: center;
+}
+.pg h5{
+    color: var(--text-color);
+    font-size: 30px;
+}
+.pg p{
+color: var(--text-color-1);
+
+
+}
+.pg a{
+    text-decoration: underline;
+   
+}
+.pg .live{
+    
+      display: flex;
+  justify-content: space-between;
+    margin-top: 15px; 
+    margin-bottom: 10px; 
+}
+.pg .live a{
+        text-decoration: none;
+        color: var(--text-color);
+        font-size: 20px;
+}
+#prozect .main button{
+    width: 335px;
+   font-size: 23px;
+  margin: 0 auto;
+  display: block;
+  background-color: #250821;
+  border: 4px solid var(--text-color);
+  border-radius: 20px;
+ filter: drop-shadow(0 0 15px rgb(9, 200, 159)); 
+color: var(--text-color-1);
+background: linear-gradient(to right, var(--text-color) 50%, #250821 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    transition: background-position 0.50s ease, color 0.50s ease;
+    
+
+}
+#prozect .main button:hover {
+    /* নতুন add */
+    background-position: left bottom;
+  color: #020617;
+}
+
+/* prozect section end */
+/* Contact section start */
+#contact{
+    background-color: #250821;
+    padding-bottom: 50px;
+}
+.fastway{
+    background-color: #292e33;
+    width: 370px;
+    height: 225px;
+    border-radius: 5px;
+    margin-top: 115px;
+   
+}
+ h4{
+    color: var(--text-color-1);
+    line-height: 30px;
+    margin: 40px 0;
+    text-align: center;
+}
+.fastway button{
+    width: 220px;
+    height: 55px;
+    background-color: #22c55e;
+    border: none;
+    border-radius: 5px;
+    color: var(--text-color-1);
+    font-size: 20px;
+    margin: 0 auto ;
+    margin-bottom: 50px;
+  
+  display: block;
+}
+.secondway{
+    background-color: #292e33; 
+    margin: 0 auto;
+  display: block;
+  width: 400px;    
+}
+.secondway .name{
+    background-color: #250821;
+    width: 300px;
+    height: 50px;
+    border: 1px solid var(--text-color);
+    border-radius: 5px;
+   margin-left: 35px;
+   margin-bottom: 10px;
+   color: var(--text-color-1);
+}
+.name::placeholder{
+  padding: 14px 16px;
+    text-align: left; 
+}
+.secondway button{
+ width: 300px;
+   font-size: 23px;
+  margin: 0 auto;
+  display: block;
+  background-color: #250821;
+  border: 4px solid var(--text-color);
+  border-radius: 20px;
+ filter: drop-shadow(0 0 15px rgb(9, 200, 159)); 
+color: var(--text-color-1);
+background: linear-gradient(to right, var(--text-color) 50%, #250821 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    transition: background-position 0.50s ease, color 0.50s ease;
+    
+}
+.secondway button:hover{
+       background-position: left bottom;
+  color: #020617;
+}
+.secondway h5{
+    color: var(--text-color-1);
+    text-align: center;
+}
+.secondway .icon a {
+width: 50px;
+height: 50px;
+border-radius: 50px;
+padding-top: 10px;
+margin-left: 17px;
+}
+/* Contact section end */
+/* mouse coursor start */
+.cursor{
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--text-color);
+filter: drop-shadow(0 0 10px rgb(9, 200, 159));    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%,-50%);
+    transition: all 0.1s ease;
+    border-radius: 50%;
+       z-index: 9999;
+
+}
+.dot{
+    width: 6px;
+    height: 6px;
+    background: red;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+   transform: translate(-50%,-50%);
+      transform: translate(-50%,-50%);
+   transition: all 0.15s ease;
+      z-index: 9999;
+
+
+}
+/* mouse coursor end */

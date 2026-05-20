@@ -1,0 +1,135 @@
+@media (max-width: 600px) {
+    .navmanu ul{
+    margin-top: 1px;
+        padding: 30px 54px;
+        display: flex;
+     flex-direction: column;
+     /* background: radial-gradient(circle at right, #0f0124, #1a0033, #0a0018); */
+   color: var(--text-color-1);
+   margin-left: 190px;
+   flex-wrap: nowrap;
+border-radius: 10px;
+background: transparent;
+
+box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+   
+    }
+    .navmanu {
+display: none;
+
+    }
+    
+    .navmanu.active{
+        display: block;
+    }
+    .icons{
+    color: var(--text-color-1);
+  margin-left: 320px;
+    position: absolute;
+    
+}
+  .detail .manu{
+        transform: translateY(100px);
+    }
+.icons{
+    display: block;
+}
+.navmanu .cross {
+    display: block;
+}
+
+    .icons a i{
+    color: var(--text-color-1);
+    font-size: 45px;
+    }
+    .navmanu{
+        position: relative; 
+    }
+    .navmanu .cross{
+        position: absolute;
+        font-size: 60px;  
+        margin-top: -532px;
+        margin-left: 200px;
+        color: var(--text-color-1);
+
+     }
+    .navmanu ul li {
+    font-size: 30px;
+    margin-top: 30px; 
+}
+
+
+.history h2 {
+    font-size: 30px;
+    color: var(--text-color-1);
+    line-height: 46px;
+   
+}
+
+
+
+.bennerimg img {    
+    width: 174px;
+    height: 195px;
+    margin-top: -920px;
+    margin-left: 93px;
+    
+
+   
+}
+.history p{
+    position: absolute;
+    margin-top: 228px;
+}
+.history .call{
+    
+    margin-top: 520px;
+}
+.history button{
+    margin-top: 405px;
+    margin-left: 120px;
+}
+.history .call p{
+margin-top: 0px;
+}
+.icon{
+ gap: 69px;   
+margin-bottom: 0;
+}
+.icon a{
+    font-size: 40px;
+    border: none;
+}
+.history {
+    padding-top: 120px;
+    padding-bottom: 5px;
+}
+.manu.li ul li{
+margin-left: 3px;
+margin-top: 20px;
+}
+.detail .manu{
+    padding-bottom: 20px;
+}
+.manu.c a{
+    margin-left: 10px;
+}
+.progress-bar{
+    padding-bottom: 20px;
+}
+.fastway{
+    margin-left: 11px;
+    width: 400px;
+}
+.secondway .icon a {
+width: 50px;
+height: 50px;
+border-radius: 50px;
+padding-top: 10px;
+font-size: 30px;
+border-radius: 50px;
+margin-left: 0px;
+
+
+}
+}
