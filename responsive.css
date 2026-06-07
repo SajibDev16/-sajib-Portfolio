@@ -28,7 +28,7 @@ display: none;
     }
     .icons{
     color: var(--text-color-1);
-  margin-left: 320px;
+  margin-left: 250px;
     position: absolute;
     
 }
@@ -147,4 +147,20 @@ margin-left: 0px;
     margin-left: -10px;
 
 }
+.history .call.m {
+
+    margin-left: -57px;
 }
+
+.secondway .name {
+    width: 225px;
+
+}
+.secondway button{
+    width: 180px;
+}
+    .manu.c a{
+display: none;
+    }
+    }
+
