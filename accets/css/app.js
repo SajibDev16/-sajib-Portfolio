@@ -1,3 +1,4 @@
+
 let icOns = document.querySelector('.icons');
 let navManu = document.querySelector('.navmanu');
 let crOss = document.querySelector('.cross');
@@ -27,5 +28,7 @@ window.addEventListener('scroll', () => {
 
       dot.style.left = e.clientX + 15 + "px";
       dot.style.top = e.clientY + 15 + "px";
+
+
 
     });
